@@ -7,8 +7,8 @@
 
   // Features to add to the dev container. More info: https://containers.dev/features.
   "features": {
-    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {},
-    "ghcr.io/zjy040525/devcontainer-features/claude-config-persist:1": {}
+    "ghcr.io/maescalantehe/devcontainer-features/claude-code:2.0.0": {},
+    "ghcr.io/zjy040525/devcontainer-features/claude-config-persist:1.0.1": {}
   },
 
   // Use 'forwardPorts' to make a list of ports inside the container available locally.
